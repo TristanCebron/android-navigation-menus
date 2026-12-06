@@ -1,3 +1,223 @@
 <resources>
-    <string name="app_name">User navigation and working with menus</string>
+    <!-- Naslovi aktivnosti -->
+    <string name="app_name">Modni katalog</string>
+    <string name="title_categories">Kategorije izdelkov</string>
+    <string name="title_detail">Podrobnosti izdelka</string>
+    <string name="title_new_product">Nov izdelek</string>
+    <string name="title_edit_product">Uredi izdelek</string>
+    <string name="title_favorites">Priljubljeno</string>
+    <string name="title_settings">Nastavitve</string>
+    <string name="title_about">O aplikaciji</string>
+
+    <!-- Glavni zaslon -->
+    <string name="hero_welcome">Dobrodošli v</string>
+    <string name="hero_description">Brskajte po obutvi, oblačilih in dodatkih, shranite priljubljene izdelke in jih delite s prijatelji.</string>
+    <string name="hero_stats">%1$s · priljubljenih: %2$d</string>
+    <string name="section_featured">Priporočeno za vas</string>
+    <string name="section_categories">Kategorije</string>
+    <string name="section_all_products">Vsi izdelki</string>
+    <string name="section_search_results">Rezultati iskanja</string>
+    <string name="active_filters">Filter: %1$s</string>
+    <string name="badge_featured">Priporočeno</string>
+
+    <!-- Kategorije (zavihki) -->
+    <string-array name="categories">
+        <item>Obutev</item>
+        <item>Oblačila</item>
+        <item>Dodatki</item>
+    </string-array>
+
+    <!-- Navigacijski predal -->
+    <string name="nav_header_subtitle">Kategorije izdelkov in priporočila</string>
+    <string name="nav_header_logo">Logotip aplikacije</string>
+    <string name="nav_home">Domov</string>
+    <string name="nav_footwear">Obutev</string>
+    <string name="nav_clothes">Oblačila</string>
+    <string name="nav_accessories">Dodatki</string>
+    <string name="nav_favorites">Priljubljeno</string>
+    <string name="nav_section_other">Ostalo</string>
+    <string name="nav_settings">Nastavitve</string>
+    <string name="nav_share">Deli aplikacijo</string>
+    <string name="nav_about">O aplikaciji</string>
+    <string name="drawer_open">Odpri navigacijski predal</string>
+    <string name="drawer_close">Zapri navigacijski predal</string>
+
+    <!-- Meni z možnostmi -->
+    <string name="action_search">Iskanje</string>
+    <string name="search_hint">Išči po nazivu ali opisu …</string>
+    <string name="action_add">Dodaj izdelek</string>
+    <string name="action_show_grid">Prikaži mrežo</string>
+    <string name="action_show_list">Prikaži seznam</string>
+    <string name="action_sort">Razvrsti</string>
+    <string name="action_filter">Filtriraj</string>
+    <string name="action_settings">Nastavitve</string>
+    <string name="action_about">O aplikaciji</string>
+    <string name="sort_title_asc">Naziv (A–Ž)</string>
+    <string name="sort_title_desc">Naziv (Ž–A)</string>
+    <string name="sort_price_asc">Cena (najnižja najprej)</string>
+    <string name="sort_price_desc">Cena (najvišja najprej)</string>
+    <string name="sort_rating">Najbolje ocenjeni</string>
+    <string name="sort_newest">Najnovejši</string>
+    <string name="filter_all">Vse kategorije</string>
+    <string name="filter_favorites_only">Samo priljubljeni</string>
+
+    <!-- Kontekstni meni in gumbi -->
+    <string name="action_edit">Uredi</string>
+    <string name="action_share">Deli</string>
+    <string name="action_delete">Izbriši</string>
+    <string name="action_favorite">Dodaj med priljubljene</string>
+    <string name="action_unfavorite">Odstrani iz priljubljenih</string>
+    <string name="action_copy">Kopiraj</string>
+    <string name="action_undo">Razveljavi</string>
+    <string name="action_save">Shrani</string>
+    <string name="action_cancel">Prekliči</string>
+    <string name="action_delete_confirm">Izbriši</string>
+    <string name="action_reset">Ponastavi</string>
+
+    <!-- Seznami -->
+    <string name="subtitle_brand_category">%1$s · %2$s</string>
+    <string name="empty_list">V tej kategoriji ni izdelkov.\nDodajte novega z gumbom +.</string>
+    <string name="empty_search">Ni izdelkov, ki bi ustrezali iskanju.</string>
+    <string name="empty_favorites">Nimate še priljubljenih izdelkov.\nDolgo pritisnite na izdelek in izberite »Dodaj med priljubljene«.</string>
+    <string name="cd_favorite">Priljubljen izdelek</string>
+    <string name="count_product_one">%d izdelek</string>
+    <string name="count_product_two">%d izdelka</string>
+    <string name="count_product_few">%d izdelki</string>
+    <string name="count_product_many">%d izdelkov</string>
+
+    <!-- Podrobnosti -->
+    <string name="section_description">Opis</string>
+    <string name="section_details">Dodatni podatki</string>
+    <string name="label_brand">Znamka</string>
+    <string name="label_category">Kategorija</string>
+    <string name="label_type">Vrsta izdelka</string>
+    <string name="label_gender">Za koga</string>
+    <string name="label_color">Barva</string>
+    <string name="label_rating">Ocena</string>
+    <string name="label_code">Šifra izdelka</string>
+    <string name="label_added">Dodano</string>
+    <string name="label_featured">Priporočen izdelek (prikaz v vrtiljaku)</string>
+    <string name="hint_long_press">Namig: dolg pritisk na vsebino odpre kontekstni meni.</string>
+    <string name="detail_placeholder">Izberite izdelek na seznamu za prikaz podrobnosti.</string>
+
+    <!-- Obrazec -->
+    <string name="preview_label">Predogled</string>
+    <string name="preview_placeholder">Naziv izdelka</string>
+    <string name="hint_title">Naziv izdelka *</string>
+    <string name="hint_brand">Znamka *</string>
+    <string name="hint_price">Cena *</string>
+    <string name="hint_short">Kratek opis *</string>
+    <string name="hint_long">Daljši opis</string>
+    <string name="helper_optional">Neobvezno</string>
+    <string name="currency_suffix">€</string>
+    <string name="gender_men">Moški</string>
+    <string name="gender_women">Ženske</string>
+    <string name="gender_unisex">Unisex</string>
+    <string name="error_required">To polje je obvezno.</string>
+    <string name="error_title_short">Naziv mora imeti vsaj 3 znake.</string>
+    <string name="error_price">Vnesite veljavno ceno (večjo od 0).</string>
+
+    <string-array name="product_types">
+        <item>Superge</item>
+        <item>Škornji</item>
+        <item>Majica / srajca</item>
+        <item>Jakna / pulover</item>
+        <item>Hlače</item>
+        <item>Ura</item>
+        <item>Torba / nahrbtnik</item>
+        <item>Kapa</item>
+        <item>Očala</item>
+    </string-array>
+
+    <string-array name="product_colors">
+        <item>Indigo</item>
+        <item>Roza</item>
+        <item>Turkizna</item>
+        <item>Oranžna</item>
+        <item>Rjava</item>
+        <item>Siva</item>
+        <item>Zelena</item>
+        <item>Rdeča</item>
+        <item>Vijolična</item>
+        <item>Grafitna</item>
+    </string-array>
+
+    <string-array name="genders">
+        <item>Moški</item>
+        <item>Ženske</item>
+        <item>Unisex</item>
+    </string-array>
+
+    <!-- Sporočila (Toast / Snackbar) -->
+    <string name="msg_added">Izdelek je bil dodan.</string>
+    <string name="msg_saved">Spremembe so shranjene.</string>
+    <string name="msg_deleted">Izdelek je bil izbrisan.</string>
+    <string name="msg_delete_failed">Brisanje ni uspelo.</string>
+    <string name="msg_delete_cancelled">Brisanje preklicano.</string>
+    <string name="msg_copied">Besedilo je kopirano v odložišče.</string>
+    <string name="msg_favorite_added">Dodano med priljubljene.</string>
+    <string name="msg_favorite_removed">Odstranjeno iz priljubljenih.</string>
+    <string name="msg_form_invalid">Preverite označena polja.</string>
+    <string name="msg_product_missing">Izdelek ne obstaja več.</string>
+    <string name="msg_setting_saved">Nastavitev je shranjena.</string>
+    <string name="msg_reset_done">Podatki so ponastavljeni.</string>
+
+    <!-- Pogovorna okna -->
+    <string name="dialog_delete_title">Izbris izdelka</string>
+    <string name="dialog_delete_message">Ali res želite izbrisati izdelek »%1$s«? Tega dejanja ni mogoče razveljaviti.</string>
+    <string name="dialog_reset_title">Ponastavitev podatkov</string>
+    <string name="dialog_reset_message">Vsi dodani in spremenjeni izdelki bodo izbrisani, katalog pa bo obnovljen na začetno stanje. Želite nadaljevati?</string>
+
+    <!-- Deljenje in odložišče -->
+    <string name="share_chooser_title">Deli prek …</string>
+    <string name="share_product_text">%1$s (%2$s) – %3$s\n%4$s\n\nPoslano iz aplikacije Modni katalog.</string>
+    <string name="share_app_text">Preizkusi aplikacijo Modni katalog – pregleden katalog obutve, oblačil in dodatkov!</string>
+    <string name="clip_label">Izdelek</string>
+
+    <!-- Nastavitve -->
+    <string name="settings_section_appearance">Videz</string>
+    <string name="settings_section_display">Prikaz izdelkov</string>
+    <string name="settings_section_data">Podatki</string>
+    <string name="setting_theme">Tema</string>
+    <string name="setting_font">Velikost pisave</string>
+    <string name="setting_default_view">Privzeti način prikaza</string>
+    <string name="setting_default_sort">Privzeto razvrščanje</string>
+    <string name="setting_show_featured">Prikaži priporočene izdelke</string>
+    <string name="setting_show_featured_on">Vrtiljak je prikazan na glavnem zaslonu</string>
+    <string name="setting_show_featured_off">Vrtiljak je skrit</string>
+    <string name="setting_reset">Ponastavi podatke</string>
+    <string name="setting_reset_summary">Obnovi začetni katalog izdelkov</string>
+
+    <string-array name="theme_options">
+        <item>Sistemska</item>
+        <item>Svetla</item>
+        <item>Temna</item>
+    </string-array>
+    <string-array name="font_options">
+        <item>Majhna</item>
+        <item>Običajna</item>
+        <item>Velika</item>
+    </string-array>
+    <string-array name="view_options">
+        <item>Seznam</item>
+        <item>Mreža</item>
+    </string-array>
+    <!-- vrstni red se ujema s CatalogState.SORT_* -->
+    <string-array name="sort_options">
+        <item>Naziv (A–Ž)</item>
+        <item>Naziv (Ž–A)</item>
+        <item>Cena (najnižja najprej)</item>
+        <item>Cena (najvišja najprej)</item>
+        <item>Najbolje ocenjeni</item>
+        <item>Najnovejši</item>
+    </string-array>
+
+    <!-- O aplikaciji -->
+    <string name="about_version">Različica %1$s</string>
+    <string name="about_description">Modni katalog je učna aplikacija, ki prikazuje različne načine uporabniške navigacije v sistemu Android: navigacijski predal, zavihke, sezname, podrobnosti, kontekstni meni in meni z možnostmi.</string>
+    <string name="about_author">Avtor: Tristan Cebron</string>
+    <string name="about_school">Šolski center Nova Gorica</string>
+    <string name="about_course">Razvoj mobilnih aplikacij – Naloga 8</string>
+    <string name="about_features_title">Kaj aplikacija omogoča</string>
+    <string name="about_features">• pregled izdelkov po kategorijah (zavihki in poteg)\n• seznam ali mrežni prikaz\n• iskanje, razvrščanje in filtriranje\n• dodajanje, urejanje in brisanje izdelkov\n• priljubljeni izdelki, deljenje in kopiranje\n• svetla in temna tema ter velikost pisave</string>
 </resources>
