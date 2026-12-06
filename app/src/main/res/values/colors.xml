@@ -2,4 +2,27 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_20">#33FFFFFF</color>
+
+    <!-- Barve blagovne znamke (po zgledu primerov: indigo + roza poudarek) -->
+    <color name="brand_indigo">#FF3F51B5</color>
+    <color name="brand_indigo_dark">#FF283593</color>
+    <color name="brand_pink">#FFFF4081</color>
+
+    <!-- Svetla tema -->
+    <color name="toolbar_bg">#FF3F51B5</color>
+    <color name="hero_start">#FF3F51B5</color>
+    <color name="hero_end">#FFD81B60</color>
+    <color name="primary">#FF3F51B5</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="primary_container">#FFDEE0FF</color>
+    <color name="on_primary_container">#FF00105C</color>
+    <color name="secondary_container">#FFFFD9E2</color>
+    <color name="on_secondary_container">#FF3E001D</color>
+    <color name="app_background">#FFF4F5FB</color>
+    <color name="app_surface">#FFFFFFFF</color>
+    <color name="pill_bg">#FFE8EAF6</color>
+    <color name="pill_text">#FF283593</color>
+    <color name="divider">#1F000000</color>
 </resources>
