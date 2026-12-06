@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "User navigation and working with menus"
+rootProject.name = "NavigationShowcaseApp"
 include(":app")
  
