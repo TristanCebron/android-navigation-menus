@@ -3,6 +3,7 @@
     xmlns:tools="http://schemas.android.com/tools">
 
     <application
+        android:name=".CatalogApp"
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
@@ -10,17 +11,61 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.UserNavigationAndWorkingWithMenus">
+        android:theme="@style/Theme.ModniKatalog"
+        tools:targetApi="31">
+
+        <!-- Glavni zaslon (Parent Screen) -->
         <activity
             android:name=".MainActivity"
             android:exported="true"
-            android:windowSoftInputMode="adjustResize">
+            android:label="@string/app_name"
+            android:launchMode="singleTop">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- Zasloni s seznami kategorij (Collection Siblings) -->
+        <activity
+            android:name=".CategoriesActivity"
+            android:exported="false"
+            android:label="@string/title_categories"
+            android:launchMode="singleTop"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- Podrobnosti izdelka (Section Siblings) -->
+        <activity
+            android:name=".DetailActivity"
+            android:exported="false"
+            android:label="@string/title_detail"
+            android:parentActivityName=".CategoriesActivity" />
+
+        <activity
+            android:name=".EditProductActivity"
+            android:exported="false"
+            android:label="@string/title_new_product"
+            android:parentActivityName=".MainActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".FavoritesActivity"
+            android:exported="false"
+            android:label="@string/title_favorites"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:label="@string/title_settings"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".AboutActivity"
+            android:exported="false"
+            android:label="@string/title_about"
+            android:parentActivityName=".MainActivity" />
     </application>
 
 </manifest>
