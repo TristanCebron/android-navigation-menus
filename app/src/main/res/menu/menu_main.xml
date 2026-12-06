@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Meni z možnostmi glavnega zaslona: 3 ikone v naslovni vrstici, ostalo v Overflow Menu -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_search"
+        android:icon="@drawable/ic_search"
+        android:title="@string/action_search"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"
+        app:showAsAction="always|collapseActionView" />
+
+    <item
+        android:id="@+id/action_add"
+        android:icon="@drawable/ic_add"
+        android:title="@string/action_add"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_toggle_view"
+        android:icon="@drawable/ic_view_grid"
+        android:title="@string/action_show_grid"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_sort"
+        android:icon="@drawable/ic_sort"
+        android:title="@string/action_sort"
+        app:showAsAction="never">
+        <menu>
+            <group
+                android:id="@+id/group_sort"
+                android:checkableBehavior="single">
+                <item
+                    android:id="@+id/sort_title_asc"
+                    android:title="@string/sort_title_asc" />
+                <item
+                    android:id="@+id/sort_title_desc"
+                    android:title="@string/sort_title_desc" />
+                <item
+                    android:id="@+id/sort_price_asc"
+                    android:title="@string/sort_price_asc" />
+                <item
+                    android:id="@+id/sort_price_desc"
+                    android:title="@string/sort_price_desc" />
+                <item
+                    android:id="@+id/sort_rating"
+                    android:title="@string/sort_rating" />
+                <item
+                    android:id="@+id/sort_newest"
+                    android:title="@string/sort_newest" />
+            </group>
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/action_filter"
+        android:icon="@drawable/ic_filter"
+        android:title="@string/action_filter"
+        app:showAsAction="never">
+        <menu>
+            <group
+                android:id="@+id/group_filter_category"
+                android:checkableBehavior="single">
+                <item
+                    android:id="@+id/filter_all"
+                    android:title="@string/filter_all" />
+                <item
+                    android:id="@+id/filter_footwear"
+                    android:title="@string/nav_footwear" />
+                <item
+                    android:id="@+id/filter_clothes"
+                    android:title="@string/nav_clothes" />
+                <item
+                    android:id="@+id/filter_accessories"
+                    android:title="@string/nav_accessories" />
+            </group>
+            <item
+                android:id="@+id/filter_favorites"
+                android:checkable="true"
+                android:title="@string/filter_favorites_only" />
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/action_settings"
+        android:icon="@drawable/ic_settings"
+        android:title="@string/action_settings"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_about"
+        android:icon="@drawable/ic_info"
+        android:title="@string/action_about"
+        app:showAsAction="never" />
+</menu>

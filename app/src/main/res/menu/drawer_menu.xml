@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Možnosti navigacijskega predala -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group
+        android:id="@+id/group_main"
+        android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home"
+            android:title="@string/nav_home" />
+        <item
+            android:id="@+id/nav_footwear"
+            android:icon="@drawable/ic_type_sneaker"
+            android:title="@string/nav_footwear" />
+        <item
+            android:id="@+id/nav_clothes"
+            android:icon="@drawable/ic_type_tshirt"
+            android:title="@string/nav_clothes" />
+        <item
+            android:id="@+id/nav_accessories"
+            android:icon="@drawable/ic_type_watch"
+            android:title="@string/nav_accessories" />
+        <item
+            android:id="@+id/nav_favorites"
+            android:icon="@drawable/ic_favorite"
+            android:title="@string/nav_favorites" />
+    </group>
+
+    <item
+        android:id="@+id/nav_section_other"
+        android:title="@string/nav_section_other">
+        <menu>
+            <item
+                android:id="@+id/nav_settings"
+                android:icon="@drawable/ic_settings"
+                android:title="@string/nav_settings" />
+            <item
+                android:id="@+id/nav_share"
+                android:icon="@drawable/ic_share"
+                android:title="@string/nav_share" />
+            <item
+                android:id="@+id/nav_about"
+                android:icon="@drawable/ic_info"
+                android:title="@string/nav_about" />
+        </menu>
+    </item>
+</menu>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.tabs.TabLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/tab_layout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/toolbar_bg"
+    app:tabGravity="fill"
+    app:tabIndicatorColor="@color/brand_pink"
+    app:tabIndicatorFullWidth="true"
+    app:tabIndicatorHeight="3dp"
+    app:tabMode="fixed"
+    app:tabRippleColor="@color/white_20"
+    app:tabSelectedTextColor="@color/white"
+    app:tabTextAppearance="@style/TextAppearance.ModniKatalog.Tab"
+    app:tabTextColor="@color/white_70" />

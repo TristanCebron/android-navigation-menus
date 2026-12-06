@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Temna tema -->
+    <color name="toolbar_bg">#FF1E2550</color>
+    <color name="hero_start">#FF2A3478</color>
+    <color name="hero_end">#FF8E1747</color>
+    <color name="primary">#FFBAC3FF</color>
+    <color name="on_primary">#FF08218A</color>
+    <color name="primary_container">#FF2A3A99</color>
+    <color name="on_primary_container">#FFDEE0FF</color>
+    <color name="secondary_container">#FF8E1747</color>
+    <color name="on_secondary_container">#FFFFD9E2</color>
+    <color name="app_background">#FF121318</color>
+    <color name="app_surface">#FF1B1C22</color>
+    <color name="pill_bg">#FF2A2F4A</color>
+    <color name="pill_text">#FFDEE0FF</color>
+    <color name="divider">#1FFFFFFF</color>
+</resources>
