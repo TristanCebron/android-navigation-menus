@@ -7,22 +7,11 @@ It demonstrates Android navigation patterns (Back, Up/Ancestral, Descendant, and
 Author: **Tristan Cebron** · School Centre Nova Gorica
 
 ## Screenshots
-
-| Main Screen | Navigation Drawer | Categories (Tabs) |
-|:---:|:---:|:---:|
-| ![Main Screen](docs/screenshots/01_glavni_zaslon.png) | ![Navigation Drawer](docs/screenshots/02_navigacijski_predal.png) | ![Tabs](docs/screenshots/03_kategorije_zavihki.png) |
-
-| Grid View | Context Menu | Product Details |
-|:---:|:---:|:---:|
-| ![Grid View](docs/screenshots/04_mrezni_prikaz.png) | ![Context Menu](docs/screenshots/05_kontekstni_meni.png) | ![Product Details](docs/screenshots/06_podrobnosti.png) |
-
-| Add/Edit Form | Options Menu | Settings |
-|:---:|:---:|:---:|
-| ![Add/Edit Form](docs/screenshots/07_obrazec.png) | ![Options Menu](docs/screenshots/08_meni_z_moznostmi.png) | ![Settings](docs/screenshots/09_nastavitve.png) |
-
-| Dark Theme | App Icon |
-|:---:|:---:|
-| ![Dark Theme](docs/screenshots/10_temna_tema.png) | ![App Icon](docs/screenshots/11_ikona.png) |
+<img width="236" height="489" alt="Posnetek zaslona 2026-12-07 094204" src="https://github.com/user-attachments/assets/930c78fa-6219-41d4-b995-32d7d48a4b7e" />
+<img width="232" height="488" alt="Posnetek zaslona 2026-12-07 094300" src="https://github.com/user-attachments/assets/bdc7bcca-4019-4729-9d7f-c7be2e90d582" />
+<img width="234" height="490" alt="Posnetek zaslona 2026-12-07 094427" src="https://github.com/user-attachments/assets/674d5911-8e98-4b7c-b7ea-787a39745017" />
+<img width="229" height="486" alt="Posnetek zaslona 2026-12-07 094519" src="https://github.com/user-attachments/assets/911f551b-0c11-42a8-aa26-76aced45b3ba" />
+<img width="231" height="483" alt="Posnetek zaslona 2026-12-07 094616" src="https://github.com/user-attachments/assets/c805be66-2986-4c68-bd16-2c75712ae556" />|
 
 ## Features
 
